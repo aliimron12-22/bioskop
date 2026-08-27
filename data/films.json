@@ -1,0 +1,92 @@
+{
+  "films": [
+    {
+      "id": 1,
+      "title": "Avatar: The Way of Water",
+      "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      "genre": ["Action", "Adventure", "Sci-Fi"],
+      "rating": 7.8,
+      "duration": "192 min",
+      "synopsis": "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na'vi race to protect their planet.",
+      "trailer": "https://www.youtube.com/embed/d9MyW72ELq0",
+      "schedules": [
+        { "studio": "A", "type": "regular", "times": ["10:00", "14:30", "19:00"] },
+        { "studio": "B", "type": "vip", "times": ["12:00", "16:30", "21:00"] }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "genre": ["Animation", "Action", "Adventure"],
+      "rating": 8.7,
+      "duration": "140 min",
+      "synopsis": "Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence.",
+      "trailer": "https://www.youtube.com/embed/shW9i6k8cB0",
+      "schedules": [
+        { "studio": "C", "type": "regular", "times": ["11:00", "15:30", "20:00"] },
+        { "studio": "D", "type": "vip", "times": ["13:00", "17:30", "22:00"] }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Oppenheimer",
+      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "genre": ["Biography", "Drama", "History"],
+      "rating": 8.5,
+      "duration": "180 min",
+      "synopsis": "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb.",
+      "trailer": "https://www.youtube.com/embed/uYPbbksJxIg",
+      "schedules": [
+        { "studio": "E", "type": "regular", "times": ["10:30", "15:00", "19:30"] },
+        { "studio": "F", "type": "vip", "times": ["13:30", "18:00", "22:30"] }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Barbie",
+      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "genre": ["Comedy", "Fantasy", "Romance"],
+      "rating": 7.0,
+      "duration": "114 min",
+      "synopsis": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans.",
+      "trailer": "https://www.youtube.com/embed/pBk4NYhWNMM",
+      "schedules": [
+        { "studio": "G", "type": "regular", "times": ["09:00", "13:00", "17:00", "21:00"] },
+        { "studio": "H", "type": "vip", "times": ["11:00", "15:00", "19:00", "23:00"] }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "John Wick: Chapter 4",
+      "poster": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
+      "genre": ["Action", "Crime", "Thriller"],
+      "rating": 7.7,
+      "duration": "169 min",
+      "synopsis": "John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe.",
+      "trailer": "https://www.youtube.com/embed/qEVUtrk8_B4",
+      "schedules": [
+        { "studio": "A", "type": "regular", "times": ["12:00", "16:00", "20:00"] },
+        { "studio": "B", "type": "vip", "times": ["14:00", "18:00", "22:00"] }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The Batman",
+      "poster": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fvez3pnsm5z0wE3a.jpg",
+      "genre": ["Action", "Crime", "Drama"],
+      "rating": 7.8,
+      "duration": "176 min",
+      "synopsis": "When a sadistic serial killer begins murdering key political figures in Gotham, Batman is forced to investigate the city's hidden corruption and question his family's involvement.",
+      "trailer": "https://www.youtube.com/embed/mqqft2x_Aa4",
+      "schedules": [
+        { "studio": "C", "type": "regular", "times": ["10:00", "14:00", "18:00", "22:00"] },
+        { "studio": "D", "type": "vip", "times": ["12:00", "16:00", "20:00"] }
+      ]
+    }
+  ],
+  "pricing": {
+    "regular": 50000,
+    "vip": 100000
+  }
+}
