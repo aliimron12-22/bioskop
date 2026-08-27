@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilih Kursi - BioskopKu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="earth"></div>
+  <div class="bg-particles">
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+    <div class="meteor"></div>
+  </div>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <a href="index.html">asta<span>aMV</span></a>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="riwayat.html">Riwayat</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="booking-info" id="bookingInfo"></div>
+    
+    <div class="seat-type-selector">
+      <button class="seat-type-btn active" data-type="regular">Reguler · 50K</button>
+      <button class="seat-type-btn" data-type="vip">VIP · 100K</button>
+    </div>
+
+    <div class="cinema-3d-container">
+      <div class="screen-3d">
+        <div class="screen">LAYAR</div>
+      </div>
+      <div class="seats-3d-wrapper">
+        <div class="seats-3d" id="seatsContainer"></div>
+      </div>
+    </div>
+
+    <div class="seat-legend">
+      <div class="legend-item"><span class="seat-demo available"></span> Tersedia</div>
+      <div class="legend-item"><span class="seat-demo selected"></span> Dipilih</div>
+      <div class="legend-item"><span class="seat-demo occupied"></span> Terisi</div>
+      <div class="legend-item"><span class="seat-demo vip"></span> VIP</div>
+    </div>
+
+    <div class="booking-summary" id="bookingSummary">
+      <div class="summary-details"></div>
+      <button class="btn-book" id="btnBook" disabled>Lanjut ke Pembayaran</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 BioskopKu. All rights reserved.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/kursi.js"></script>
+</body>
+</html>
